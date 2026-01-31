@@ -1,0 +1,13 @@
+abuse
+arrest
+arson
+assault
+burglary
+explosion
+fighting
+road accident
+robbery
+shooting
+shoplifting
+stealing
+vandalism

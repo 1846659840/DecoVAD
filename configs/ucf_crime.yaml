@@ -1,0 +1,38 @@
+seed: 42
+device: cuda
+num_workers: 4
+
+dataset:
+  name: ucf-crime
+  root: ../data/ucf-crime
+  frame_stride: 16
+  max_frames: 256
+  frame_size: 224
+  num_classes: 13
+  use_frame_labels: true
+
+model:
+  clip_model: ViT-B-16
+  clip_pretrained: openai
+  prompt_length: 8
+  ebmm_alpha: 0.2
+  temporal:
+    beta: 1.0
+    sigma_t: 8.0
+    hidden_dim: 512
+    ffn_dim: 2048
+
+mining:
+  min_support: 0.02
+  min_confidence: 0.7
+
+train:
+  epochs: 20
+  batch_size: 2
+  lr: 0.0001
+  weight_decay: 0.01
+  lambda_align: 0.001
+  lambda_contrast: 0.002
+  contrastive_margin: 0.2
+  log_every: 20
+  save_dir: ../runs/ucf-crime

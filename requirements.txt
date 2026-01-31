@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+open_clip_torch
+ultralytics
+opencv-python
+numpy
+pandas
+scikit-learn
+pyyaml
+tqdm
+pyfpgrowth
+einops
